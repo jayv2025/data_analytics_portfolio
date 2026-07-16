@@ -38,9 +38,9 @@ Query:
 [2_cohort_analysis.sql](/2_cohort_analysis.sql)
 
 **Visualization:**
+![Cohort Analyis line chart](graphs/02_cohort_analysis_line_chart.png)
+![Cohort Analyis cluster column chart](graphs/02_cohort_analysis_cluster.png)
 
-![Cohort Analyis line chart](/graphs/02_cohort_analysis_line_chart.png)
-![Cohort Analyis cluster column chart](/graphs/02_cohort_analysis_cluster.png)
 **Key Findings:**
 - Revenue per customer shows an alarming decreasing trend over time
     - 2022-2024 cohorts are consistently performing worse than earlier cohorts.
@@ -60,7 +60,7 @@ Query:
 [3_retention_analysis.sql](/3_retention_analysis.sql)
 
 **Visualization:**
-![Customer Rention Analysis](/graphs/03_retention_analysis.png)
+![Customer Rention Analysis](graphs/03_retention_analysis.png)
 **Key Findings:**
 - Cohort churn stabilizes at ~90% after 2-3 years, indicating a predictable long-term retention pattern.
 - Retention rates are consistently low (8-10%) across all cohorts, suggesting retention issues are sysmetic rather than specific to certain years.
