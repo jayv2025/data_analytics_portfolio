@@ -1,0 +1,56 @@
+"puma","neighborhood_name","borough","poverty_rate","index_score","median_income"
+"3701","Riverdale, Fieldston & Kingsbridge",Bronx,0.152,3.96009,30437
+"3706","Bedford Park, Fordham North & Norwood",Bronx,0.264,0.985036,18674
+"3702","Wakefield, Williamsbridge & Woodlawn",Bronx,0.232,2.12716,26136
+"3703","Coop City, Pelham Bay & Schuylerville",Bronx,0.14,4.52595,31573
+"3802","Hamilton Heights, Manhattanville & West Harlem",Manhattan,0.235,1.87459,24561
+"3704","Pelham Parkway, Morris Park & Laconia",Bronx,0.205,2.18063,25358
+"3705","Belmont, Crotona Park East & East Tremont",Bronx,0.308,0,14213
+"3707","Morris Heights, Fordham South & Mount Hope",Bronx,0.344,0.41066,15628
+"3808","Murray Hill, Gramercy & Stuyvesant Town",Manhattan,0.1,8.36608,73067
+"3708","Concourse, Highbridge & Mount Eden",Bronx,0.323,0.330753,16710
+"3806",Upper West Side & West Side,Manhattan,0.09,6.62093,65844
+"3709","Castle Hill, Clason Point & Parkchester",Bronx,0.264,1.42252,20300
+"4001",Greenpoint & Williamsburg,Brooklyn,0.173,4.05235,35889
+"3710","Hunts Point, Longwood & Melrose",Bronx,0.293,0.669154,15510
+"3801","Washington Heights, Inwood & Marble Hill",Manhattan,0.199,1.20979,20421
+"3803",Central Harlem,Manhattan,0.211,2.65148,26075
+"4007",Brownsville & Ocean Hill,Brooklyn,0.282,0.614497,19274
+"3804",East Harlem,Manhattan,0.231,2.33657,19510
+"3805",Upper East Side,Manhattan,0.073,6.99934,71933
+"4013",Bay Ridge & Dyker Heights,Brooklyn,0.19,4.23534,30858
+"3807","Chelsea, Clinton & Midtown Business District",Manhattan,0.108,10,65905
+"3810","Battery Park City, Greenwich Village & Soho",Manhattan,0.088,8.7177,79181
+"3809",Chinatown & Lower East Side,Manhattan,0.18,3.67251,25667
+"4101",Astoria & Long Island City,Queens,0.183,4.98035,31658
+"3901","Tottenville, Great Kills & Annadale",Staten Island,0.114,5.54297,40637
+"4107",Elmhurst & South Corona,Queens,0.271,1.53031,21889
+"3902",New Springville & South Beach,Staten Island,0.144,5.48999,35413
+"3903","Port Richmond, Stapleton & Mariners Harbor",Staten Island,0.212,4.13478,31347
+"4002",Bushwick,Brooklyn,0.251,1.1835,22264
+"4113",Howard Beach & Ozone Park,Queens,0.189,3.23873,27016
+"4003",Bedford Stuyvesant,Brooklyn,0.226,2.65078,24627
+"4004",Brooklyn Heights & Fort Greene,Brooklyn,0.121,5.58394,44313
+"4005","Park Slope, Carroll Gardens & Red Hook",Brooklyn,0.095,6.79767,57393
+"4006",Crown Heights North & Prospect Heights,Brooklyn,0.214,2.23395,29895
+"4008",East New York & Starrett City,Brooklyn,0.298,2.00281,22796
+"4009",Canarsie & Flatlands,Brooklyn,0.15,3.87072,32210
+"4010","East Flatbush, Farragut & Rugby",Brooklyn,0.19,2.48096,27248
+"4011","Crown Heights South, Prospect Lefferts & Wingate",Brooklyn,0.221,2.38553,26140
+"4012",Sunset Park & Windsor Terrace,Brooklyn,0.294,2.0983,20787
+"4014","Borough Park, Kensington & Ocean Parkway",Brooklyn,0.283,3.37728,21103
+"4015",Flatbush & Midwood,Brooklyn,0.221,3.56886,25708
+"4016","Sheepshead Bay, Gerritsen Beach & Homecrest",Brooklyn,0.194,4.46971,29307
+"4017",Bensonhurst & Bath Beach,Brooklyn,0.23,2.75383,23329
+"4018",Brighton Beach & Coney Island,Brooklyn,0.24,2.88003,19345
+"4102",Jackson Heights & North Corona,Queens,0.254,1.6921,22853
+"4103","Flushing, Murray Hill & Whitestone",Queens,0.252,3.75009,25517
+"4104","Bayside, Douglaston & Little Neck",Queens,0.135,6.96241,37432
+"4105","Queens Village, Cambria Heights & Rosedale",Queens,0.132,3.68097,32961
+"4106","Briarwood, Fresh Meadows & Hillcrest",Queens,0.22,3.93616,30239
+"4108",Forest Hills & Rego Park,Queens,0.163,6.11818,41029
+"4109",Sunnyside & Woodside,Queens,0.204,3.16226,31245
+"4110","Ridgewood, Glendale & Middle Village",Queens,0.186,3.86199,31420
+"4111",Richmond Hill & Woodhaven,Queens,0.219,2.87995,26357
+"4112","Jamaica, Hollis & St. Albans",Queens,0.204,2.81907,25946
+"4114","Far Rockaway, Breezy Point & Broad Channel",Queens,0.179,2.77886,25920

@@ -1,0 +1,56 @@
+"puma","neighborhood_name","borough","median_income","index_score","score_rank","income_rank","health_rank","rank_gap"
+"3810","Battery Park City, Greenwich Village & Soho",Manhattan,79181,8.7177,Top,1,2,-1
+"3808","Murray Hill, Gramercy & Stuyvesant Town",Manhattan,73067,8.36608,Top,2,3,-1
+"3805",Upper East Side,Manhattan,71933,6.99934,Top,3,4,-1
+"3807","Chelsea, Clinton & Midtown Business District",Manhattan,65905,10,Top,4,1,3
+"3806",Upper West Side & West Side,Manhattan,65844,6.62093,Top,5,7,-2
+"4005","Park Slope, Carroll Gardens & Red Hook",Brooklyn,57393,6.79767,Top,6,6,0
+"4004",Brooklyn Heights & Fort Greene,Brooklyn,44313,5.58394,Top,7,9,-2
+"4108",Forest Hills & Rego Park,Queens,41029,6.11818,Top,8,8,0
+"3901","Tottenville, Great Kills & Annadale",Staten Island,40637,5.54297,Top,9,10,-1
+"4104","Bayside, Douglaston & Little Neck",Queens,37432,6.96241,Top,10,5,5
+"4001",Greenpoint & Williamsburg,Brooklyn,35889,4.05235,Top,11,17,-6
+"3902",New Springville & South Beach,Staten Island,35413,5.48999,Top,12,11,1
+"4105","Queens Village, Cambria Heights & Rosedale",Queens,32961,3.68097,Middle,13,23,-10
+"4009",Canarsie & Flatlands,Brooklyn,32210,3.87072,Middle,14,20,-6
+"4101",Astoria & Long Island City,Queens,31658,4.98035,Top,15,12,3
+"3703","Coop City, Pelham Bay & Schuylerville",Bronx,31573,4.52595,Top,16,13,3
+"4110","Ridgewood, Glendale & Middle Village",Queens,31420,3.86199,Middle,17,21,-4
+"3903","Port Richmond, Stapleton & Mariners Harbor",Staten Island,31347,4.13478,Top,18,16,2
+"4109",Sunnyside & Woodside,Queens,31245,3.16226,Middle,19,28,-9
+"4013",Bay Ridge & Dyker Heights,Brooklyn,30858,4.23534,Top,20,15,5
+"3701","Riverdale, Fieldston & Kingsbridge",Bronx,30437,3.96009,Top,21,18,3
+"4106","Briarwood, Fresh Meadows & Hillcrest",Queens,30239,3.93616,Middle,22,19,3
+"4006",Crown Heights North & Prospect Heights,Brooklyn,29895,2.23395,Bottom,23,39,-16
+"4016","Sheepshead Bay, Gerritsen Beach & Homecrest",Brooklyn,29307,4.46971,Top,24,14,10
+"4010","East Flatbush, Farragut & Rugby",Brooklyn,27248,2.48096,Middle,25,36,-11
+"4113",Howard Beach & Ozone Park,Queens,27016,3.23873,Middle,26,27,-1
+"4111",Richmond Hill & Woodhaven,Queens,26357,2.87995,Middle,27,30,-3
+"4011","Crown Heights South, Prospect Lefferts & Wingate",Brooklyn,26140,2.38553,Middle,28,37,-9
+"3702","Wakefield, Williamsbridge & Woodlawn",Bronx,26136,2.12716,Bottom,29,41,-12
+"3803",Central Harlem,Manhattan,26075,2.65148,Middle,30,34,-4
+"4112","Jamaica, Hollis & St. Albans",Queens,25946,2.81907,Middle,31,31,0
+"4114","Far Rockaway, Breezy Point & Broad Channel",Queens,25920,2.77886,Middle,32,32,0
+"4015",Flatbush & Midwood,Brooklyn,25708,3.56886,Middle,33,25,8
+"3809",Chinatown & Lower East Side,Manhattan,25667,3.67251,Middle,34,24,10
+"4103","Flushing, Murray Hill & Whitestone",Queens,25517,3.75009,Middle,35,22,13
+"3704","Pelham Parkway, Morris Park & Laconia",Bronx,25358,2.18063,Bottom,36,40,-4
+"4003",Bedford Stuyvesant,Brooklyn,24627,2.65078,Middle,37,35,2
+"3802","Hamilton Heights, Manhattanville & West Harlem",Manhattan,24561,1.87459,Bottom,38,44,-6
+"4017",Bensonhurst & Bath Beach,Brooklyn,23329,2.75383,Middle,39,33,6
+"4102",Jackson Heights & North Corona,Queens,22853,1.6921,Bottom,40,45,-5
+"4008",East New York & Starrett City,Brooklyn,22796,2.00281,Bottom,41,43,-2
+"4002",Bushwick,Brooklyn,22264,1.1835,Bottom,42,49,-7
+"4107",Elmhurst & South Corona,Queens,21889,1.53031,Bottom,43,46,-3
+"4014","Borough Park, Kensington & Ocean Parkway",Brooklyn,21103,3.37728,Middle,44,26,18
+"4012",Sunset Park & Windsor Terrace,Brooklyn,20787,2.0983,Bottom,45,42,3
+"3801","Washington Heights, Inwood & Marble Hill",Manhattan,20421,1.20979,Bottom,46,48,-2
+"3709","Castle Hill, Clason Point & Parkchester",Bronx,20300,1.42252,Bottom,47,47,0
+"3804",East Harlem,Manhattan,19510,2.33657,Bottom,48,38,10
+"4018",Brighton Beach & Coney Island,Brooklyn,19345,2.88003,Middle,49,29,20
+"4007",Brownsville & Ocean Hill,Brooklyn,19274,0.614497,Bottom,50,52,-2
+"3706","Bedford Park, Fordham North & Norwood",Bronx,18674,0.985036,Bottom,51,50,1
+"3708","Concourse, Highbridge & Mount Eden",Bronx,16710,0.330753,Bottom,52,54,-2
+"3707","Morris Heights, Fordham South & Mount Hope",Bronx,15628,0.41066,Bottom,53,53,0
+"3710","Hunts Point, Longwood & Melrose",Bronx,15510,0.669154,Bottom,54,51,3
+"3705","Belmont, Crotona Park East & East Tremont",Bronx,14213,0,Bottom,55,55,0

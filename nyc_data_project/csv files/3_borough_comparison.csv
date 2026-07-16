@@ -1,0 +1,6 @@
+"borough","avg_median_income","avg_index_score","n_neighborhoods","income_rank","health_rank","rank_gap"
+Manhattan,47216,5,10,1,1,0
+Staten Island,35799,5,3,2,1,1
+Queens,29392,4,14,3,3,0
+Brooklyn,28471,3,18,4,4,0
+Bronx,21454,2,10,5,5,0
