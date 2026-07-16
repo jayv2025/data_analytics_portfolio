@@ -7,3 +7,5 @@ __pycache__/
 *.dbeaver-project
 credentials-config.json
 data-sources.json
+.settings/org.eclipse.core.resources.prefs
+.project
